@@ -4,6 +4,7 @@
 
 | # | 日期 | 标题 | 分类 | 标签 | ⭐ | 🎯 |
 |---|------|------|------|------|:--:|:--:|
+| 007 | 2026-12-24 | [决策快照复盘：用事前信息而非事后结局评价判断](ai-thoughts/007-decision-snapshot-review.md) | 观点趋势 | decision-review, hindsight, kahneman | — | — |
 | 006 | 2026-12-24 | [三层受众对齐的内网人物稿 AI 写作工作流](ai-workflow/006-intranet-profile-writing-workflow.md) | AI 工作流 | workplace-writing, audience-alignment, workflow | — | — |
 | 005 | 2026-12-23 | [人是生命，不是智能：为 AI 交互保留「不被优化」的余地](ai-thoughts/005-life-not-intelligence.md) | 观点趋势 | life, agency, non-optimization | — | — |
 | 004 | 2026-12-23 | [最小差异对比组：用「只变一个属性」帮人自己看出概念](llm-apps/004-variation-theory-minimal-contrast.md) | LLM 应用 | variation-theory, learning, contrast | — | — |
@@ -15,13 +16,13 @@
 
 | 分类 | 数量 | 占比 |
 |------|:----:|:----:|
-| LLM 应用 (llm-apps) | 3 | 50% |
+| LLM 应用 (llm-apps) | 3 | 42.9% |
 | AI 编程 (ai-coding) | 0 | — |
 | AI 多模态 (ai-media) | 0 | — |
-| AI 工作流 (ai-workflow) | 2 | 33.3% |
+| AI 工作流 (ai-workflow) | 2 | 28.6% |
 | 行业 AI (ai-industry) | 0 | — |
-| 观点趋势 (ai-thoughts) | 1 | 16.7% |
-| **合计** | **6** | **100%** |
+| 观点趋势 (ai-thoughts) | 2 | 28.6% |
+| **合计** | **7** | **100%** |
 
 ---
 
