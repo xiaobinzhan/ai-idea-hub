@@ -4,6 +4,7 @@
 
 | # | 日期 | 标题 | 分类 | 标签 | ⭐ | 🎯 |
 |---|------|------|------|------|:--:|:--:|
+| 009 | 2026-12-25 | [AI 作为不确定性的容器：把清晰留给用户](ai-thoughts/009-uncertainty-container.md) | 观点趋势 | leadership, uncertainty, ai-interaction | — | — |
 | 008 | 2026-12-25 | [给自记录系统留一块「探索配额」：对抗 March 的利用惯性](ai-thoughts/008-exploration-quota.md) | 观点趋势 | james-march, exploration, knowledge-system | — | — |
 | 007 | 2026-12-24 | [决策快照复盘：用事前信息而非事后结局评价判断](ai-thoughts/007-decision-snapshot-review.md) | 观点趋势 | decision-review, hindsight, kahneman | — | — |
 | 006 | 2026-12-24 | [三层受众对齐的内网人物稿 AI 写作工作流](ai-workflow/006-intranet-profile-writing-workflow.md) | AI 工作流 | workplace-writing, audience-alignment, workflow | — | — |
@@ -17,13 +18,13 @@
 
 | 分类 | 数量 | 占比 |
 |------|:----:|:----:|
-| LLM 应用 (llm-apps) | 3 | 37.5% |
+| LLM 应用 (llm-apps) | 3 | 33.3% |
 | AI 编程 (ai-coding) | 0 | — |
 | AI 多模态 (ai-media) | 0 | — |
-| AI 工作流 (ai-workflow) | 2 | 25% |
+| AI 工作流 (ai-workflow) | 2 | 22.2% |
 | 行业 AI (ai-industry) | 0 | — |
-| 观点趋势 (ai-thoughts) | 3 | 37.5% |
-| **合计** | **8** | **100%** |
+| 观点趋势 (ai-thoughts) | 4 | 44.4% |
+| **合计** | **9** | **100%** |
 
 ---
 
